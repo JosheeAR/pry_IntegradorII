@@ -13,41 +13,8 @@
     <!-- Bootstrap Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
-    <style>
-        body{
-            background: linear-gradient(135deg,#0d6efd,#0a58ca);
-            min-height:100vh;
-            display:flex;
-            justify-content:center;
-            align-items:center;
-        }
-
-        .login-card{
-            width:100%;
-            max-width:420px;
-            border:none;
-            border-radius:20px;
-            overflow:hidden;
-        }
-
-        .logo{
-            font-size:60px;
-            color:#0d6efd;
-        }
-
-        .btn-login{
-            width:100%;
-            border-radius:10px;
-        }
-
-        .form-control{
-            height:48px;
-        }
-
-        a{
-            text-decoration:none;
-        }
-    </style>
+    <Link rel="Stylesheet" href="login.css">
+    
 </head>
 
 <body>
