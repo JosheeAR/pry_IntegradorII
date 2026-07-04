@@ -73,13 +73,13 @@
 
 </a>
 
-<a href="login.php" class="btn btn-outline-info me-2">
+<a href="app/view/auth/login.php" class="btn btn-outline-info me-2">
 
 Login
 
 </a>
 
-<a href="register.php" class="btn btn-info">
+<a href="app/view/auth/register.php" class="btn btn-info">
 
 Registro
 
