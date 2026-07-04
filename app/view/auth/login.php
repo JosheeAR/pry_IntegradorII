@@ -138,7 +138,7 @@
 
             ¿No tienes una cuenta?
 
-            <a href="registro.php">
+            <a href="register.php">
                 Regístrate aquí
             </a>
 

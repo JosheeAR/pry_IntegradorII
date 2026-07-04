@@ -62,18 +62,10 @@
 <a class="nav-link" href="#">Ofertas</a>
 </li>
 
-<li class="nav-item">
-<a class="nav-link" href="#">Contacto</a>
-</li>
+
 
 </ul>
 
-
-<form class="d-flex me-3">
-
-<input class="form-control" type="search" placeholder="Buscar">
-
-</form>
 
 <a href="carrito.php" class="btn btn-outline-light me-2">
 
@@ -87,7 +79,7 @@ Login
 
 </a>
 
-<a href="registro.php" class="btn btn-info">
+<a href="register.php" class="btn btn-info">
 
 Registro
 
@@ -455,7 +447,7 @@ Comprar ahora
 
 <h4>
 
-BikeStore
+LaBicitienda
 
 </h4>
 
@@ -509,7 +501,7 @@ Síguenos
 
 <p class="text-center">
 
-© 2026 BikeStore - Todos los derechos reservados
+© 2026 LaBicitienda
 
 </p>
 
